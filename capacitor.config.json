@@ -1,0 +1,9 @@
+{
+  "appId": "com.sabaai.mo",
+  "appName": "Sabaai Mo",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}

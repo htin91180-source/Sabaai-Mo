@@ -1,0 +1,13 @@
+{
+  "name": "sabaai-mo",
+  "version": "2.1.0",
+  "description": "Sabaai Mo - Fun Thai Learning App",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
